@@ -1,0 +1,6 @@
+Name: Okwakpam Elvis
+Matric Number: 23CG034119
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method: Pickle
+Live URL: https:/https://wine-prediction-project-okwakpam-elvis.onrender.com
+GitHub Repository: https://github.com/OkwakpamElvis001/Wine_prediction_Project_Okwakpam_Elvis_23CG034119
